@@ -1,25 +1,44 @@
 # Modellazione di un dispenser di sapone
 ## Inserimento delle immagini 
-Per iniziare bisogna inserire delle immagini guida 
+Per iniziare bisogna inserire delle immagini guida.
+
 Creo un piano e ne inserisco il materiale con il comando MATERIAL EDITOR. 
 
 Successivamente utilizzo il comando ASSIGN MATERIAL TO SELECTION e SHOW SHADED MATERIAL IN VIEWPORT.
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/1.png
+
 ## Modellazione della base
 Creo una box, seguendo l'immagine per decidere le misure.
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/4.png
+
 Arrotondo i bordi della box selezionandoli e cliccando CHAMFER.
 
-Seleziono poi il bordo inferiore e clicco EXTRUDE per creare un bordo interno. 
-
+Seleziono poi il bordo inferiore e clicco EXTRUDE per creare un bordo interno.
+ 
 Successivamente creo una rientranza selezionando il bordo appena creato e passando alla selezione delle sue facce interne. Lo alzo con il comando BEVEL (mantenendo la seconda misura nelle opzioni pari a zero).
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/7.png
+
 ## Modellazione del corpo dell'oggetto
-Copio il piano superiore della base (SHIFT+MOVE) e utilizzo SCALE per aumentarne l'ampiezza, poi uso EXTRUDE per aumenterne l'altezza creando così un solido.
+Copio la superficie superiore dell'oggetto precedente (SHIFT+MOVE) e utilizzo SCALE per aumentarne l'ampiezza.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/10.png
+
+Poi uso EXTRUDE per aumenterne l'altezza creando così un solido.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/13.png
 
 Ne chiudo la parte inferiore selezionando i bordi e unendoli tra loro usando il comando BRIDGE. 
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/chiusura%20base%20%20(1).png
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/chiusura%20base.png
+
 Per seguire la forma della foto seleziono le facce superiori del solido appena creato e utilizzo SCALE. In questo modo le dimensioni aumentano salendo.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/16.png
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/17.png
 
 ## Modellazione parte metallica
 Per la parte metallica inizio selezionando le facce superiori del mio oggetto e copiarle, creando così un piano nuovo.
