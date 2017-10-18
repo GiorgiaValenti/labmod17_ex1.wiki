@@ -83,11 +83,13 @@ https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/40.png
 
 Dopo aver unito il piccolo cilindro e la box incurvata, ne seleziono i bordi della parte inferiore e utilizzo il comando EXTRUDE e successivamente BEVEL sulle facce interne create con extrude per poter creare una rientranza. 
 
-
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/50.png
 
 In questo modo ottengo una forma scavata al suo interno e con un bordo, nella quale è inserito il piccolo cilindro che diventa così visibile. 
 
 Allineo tutte le parti e le unisco con il comando ATTACH presente in edit poly.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/51.png
 
 
 
