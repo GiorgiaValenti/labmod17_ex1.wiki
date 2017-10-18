@@ -43,25 +43,48 @@ https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/17.png
 ## Modellazione parte metallica
 Per la parte metallica inizio selezionando le facce superiori del mio oggetto e copiarle, creando così un piano nuovo.
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/19.png
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/20.png
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/21.png
+
 Poi utilizzo sul piano EXTRUDE per dare un'altezza. 
 
 Chiudo poi la base del pezzo selezionando i vari bordi e facendo BRIDGE.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/26.png
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/27.png
 
 Allineo poi il corpo già creato con la parte nuove, utilizzando ALLIGN (ALT+A) con maximum.
  
 Copio l'oggeto appena creato e lo scalo per diminuirne le dimensioni (SCALE) e lo allineo con quello precedente.
 
-Creo un cilindro e lo posiziono sopra all'oggetto con ALLIGN, dopo averne scelto il pivot (HIERARCHY_EFFECT PIVOT ONLY).
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/24.png
+
+Creo un cilindro e lo posiziono sopra all'oggetto con ALLIGN (ALT+A), dopo averne scelto il pivot (HIERARCHY_EFFECT PIVOT ONLY).
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/29.png
+
 ## Modellazione della parte curva metallica
 Creo una box utilizzando le foto per ottenere una misura simile.
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/32.png
 
 Ne inseriscono diversi loop (SWIFT LOOP o SHIFT+R) per modificarne la geometria. Lo seleziono e seleziono EDIT POLY.
 
 Seleziono i vari loop nelle opzioni degli EDGE e con MOVE ricreo la curvatura della foto.
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/41.png
+
 Creo un piccolo cilindro di cui ne modifico la forma allo stesso modo della box precedente e gli do la stessa curvatura (questi infatti saranno poi incastrati tra loro).
 
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/42.png
+
+https://github.com/GiorgiaValenti/labmod17_ex1/blob/master/img/tutorial/40.png
+
 Dopo aver unito il piccolo cilindro e la box incurvata, ne seleziono i bordi della parte inferiore e utilizzo il comando EXTRUDE e successivamente BEVEL sulle facce interne create con extrude per poter creare una rientranza. 
+
+
+
 In questo modo ottengo una forma scavata al suo interno e con un bordo, nella quale è inserito il piccolo cilindro che diventa così visibile. 
 
 Allineo tutte le parti e le unisco con il comando ATTACH presente in edit poly.
