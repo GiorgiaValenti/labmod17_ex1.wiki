@@ -90,7 +90,7 @@ In questo modo ottengo una forma scavata al suo interno e con un bordo, nella qu
 ## Fine della modellazione
 Per migliorare l'oggetto modellato è possibile creare una rientranza per il primo cilindro metallico creato. 
 Creo un cerchio (presente nelle SPLINES) e lo posiziono sopra la base metallica su cui poggi il cilindro, nella posizione desiderata.
-Cambio categoria passando da STANDARD PRIMITIVES a COMPOUND OBJECTS. Seleziono la base metallica e clicco su SHAPE MERGE, PICK SHAPE e infine seleziono il cerchio. Ora ho il cerchio disegnato sulla base e posso estrudelo creando una rientranza.
+Cambio categoria passando da STANDARD PRIMITIVES a COMPOUND OBJECTS. Seleziono la base metallica e clicco su SHAPE MERGE, PICK SHAPE e infine seleziono il cerchio. Ora, dopo aver cancellato la spline del cerchio, ho il cerchio disegnato sulla base e posso estrudelo creando una rientranza.
 
 Allineo tutte le parti e le unisco con il comando ATTACH presente in edit poly.
 
